@@ -1,0 +1,262 @@
+{
+    "Machine Learning Engineer": {
+        "posting_count": 200,
+        "skills": {
+            "Python": {
+                "count": 200,
+                "weight": 1.0,
+                "demand_percent": 100.0
+            },
+            "Machine Learning": {
+                "count": 200,
+                "weight": 1.0,
+                "demand_percent": 100.0
+            },
+            "PyTorch": {
+                "count": 39,
+                "weight": 0.195,
+                "demand_percent": 19.5
+            },
+            "Deep Learning": {
+                "count": 74,
+                "weight": 0.37,
+                "demand_percent": 37.0
+            },
+            "Pandas": {
+                "count": 79,
+                "weight": 0.395,
+                "demand_percent": 39.5
+            },
+            "NumPy": {
+                "count": 125,
+                "weight": 0.625,
+                "demand_percent": 62.5
+            },
+            "Scikit-learn": {
+                "count": 83,
+                "weight": 0.415,
+                "demand_percent": 41.5
+            },
+            "TensorFlow": {
+                "count": 82,
+                "weight": 0.41,
+                "demand_percent": 41.0
+            },
+            "SQL": {
+                "count": 36,
+                "weight": 0.18,
+                "demand_percent": 18.0
+            }
+        }
+    },
+    "Full Stack Developer": {
+        "posting_count": 200,
+        "skills": {
+            "JavaScript": {
+                "count": 166,
+                "weight": 0.83,
+                "demand_percent": 83.0
+            },
+            "React": {
+                "count": 169,
+                "weight": 0.845,
+                "demand_percent": 84.5
+            },
+            "Git": {
+                "count": 40,
+                "weight": 0.2,
+                "demand_percent": 20.0
+            },
+            "REST APIs": {
+                "count": 40,
+                "weight": 0.2,
+                "demand_percent": 20.0
+            },
+            "SQL": {
+                "count": 65,
+                "weight": 0.325,
+                "demand_percent": 32.5
+            },
+            "HTML": {
+                "count": 80,
+                "weight": 0.4,
+                "demand_percent": 40.0
+            },
+            "CSS": {
+                "count": 80,
+                "weight": 0.4,
+                "demand_percent": 40.0
+            },
+            "Bootstrap": {
+                "count": 31,
+                "weight": 0.155,
+                "demand_percent": 15.5
+            },
+            "Node.js": {
+                "count": 95,
+                "weight": 0.475,
+                "demand_percent": 47.5
+            },
+            "Express.js": {
+                "count": 46,
+                "weight": 0.23,
+                "demand_percent": 23.0
+            },
+            "MongoDB": {
+                "count": 46,
+                "weight": 0.23,
+                "demand_percent": 23.0
+            },
+            "Python": {
+                "count": 34,
+                "weight": 0.17,
+                "demand_percent": 17.0
+            },
+            "FastAPI": {
+                "count": 34,
+                "weight": 0.17,
+                "demand_percent": 17.0
+            }
+        }
+    },
+    "Data Analyst": {
+        "posting_count": 200,
+        "skills": {
+            "Python": {
+                "count": 130,
+                "weight": 0.65,
+                "demand_percent": 65.0
+            },
+            "SQL": {
+                "count": 200,
+                "weight": 1.0,
+                "demand_percent": 100.0
+            },
+            "Pandas": {
+                "count": 77,
+                "weight": 0.385,
+                "demand_percent": 38.5
+            },
+            "NumPy": {
+                "count": 43,
+                "weight": 0.215,
+                "demand_percent": 21.5
+            },
+            "Excel": {
+                "count": 157,
+                "weight": 0.785,
+                "demand_percent": 78.5
+            },
+            "Power BI": {
+                "count": 109,
+                "weight": 0.545,
+                "demand_percent": 54.5
+            },
+            "Tableau": {
+                "count": 84,
+                "weight": 0.42,
+                "demand_percent": 42.0
+            }
+        }
+    },
+    "Backend Developer": {
+        "posting_count": 200,
+        "skills": {
+            "Python": {
+                "count": 139,
+                "weight": 0.695,
+                "demand_percent": 69.5
+            },
+            "Java": {
+                "count": 102,
+                "weight": 0.51,
+                "demand_percent": 51.0
+            },
+            "Django": {
+                "count": 37,
+                "weight": 0.185,
+                "demand_percent": 18.5
+            },
+            "REST APIs": {
+                "count": 125,
+                "weight": 0.625,
+                "demand_percent": 62.5
+            },
+            "PostgreSQL": {
+                "count": 73,
+                "weight": 0.365,
+                "demand_percent": 36.5
+            },
+            "SQL": {
+                "count": 88,
+                "weight": 0.44,
+                "demand_percent": 44.0
+            },
+            "Spring Boot": {
+                "count": 80,
+                "weight": 0.4,
+                "demand_percent": 40.0
+            },
+            "Git": {
+                "count": 75,
+                "weight": 0.375,
+                "demand_percent": 37.5
+            },
+            "Flask": {
+                "count": 39,
+                "weight": 0.195,
+                "demand_percent": 19.5
+            },
+            "MongoDB": {
+                "count": 39,
+                "weight": 0.195,
+                "demand_percent": 19.5
+            },
+            "FastAPI": {
+                "count": 44,
+                "weight": 0.22,
+                "demand_percent": 22.0
+            }
+        }
+    },
+    "Frontend Developer": {
+        "posting_count": 200,
+        "skills": {
+            "HTML": {
+                "count": 119,
+                "weight": 0.595,
+                "demand_percent": 59.5
+            },
+            "CSS": {
+                "count": 119,
+                "weight": 0.595,
+                "demand_percent": 59.5
+            },
+            "JavaScript": {
+                "count": 157,
+                "weight": 0.785,
+                "demand_percent": 78.5
+            },
+            "Bootstrap": {
+                "count": 33,
+                "weight": 0.165,
+                "demand_percent": 16.5
+            },
+            "React": {
+                "count": 176,
+                "weight": 0.88,
+                "demand_percent": 88.0
+            },
+            "REST APIs": {
+                "count": 50,
+                "weight": 0.25,
+                "demand_percent": 25.0
+            },
+            "Git": {
+                "count": 74,
+                "weight": 0.37,
+                "demand_percent": 37.0
+            }
+        }
+    }
+}

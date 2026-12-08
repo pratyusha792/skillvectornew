@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+pydantic
+pytest
+PyJWT
+pwdlib[argon2]
